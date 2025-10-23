@@ -1,8 +1,17 @@
-# NUTTYB RAPTOR GUIDE BY CYNDER QUINN (CQs)
+# NuttyB Raptor Guide by Cynder Quinn (CQs)
 
 This is an AI converted version of the [original](https://docs.google.com/document/d/11FfEiKAjp0NSKTwvmywqUNefrOqVapnW5e3o5azSmXY/) guide by Cynder Quinn (CQs). 
 
-## CORTEX NUTTYB RAPTOR GUIDE
+## Table of Contents
+
+- [Cortex NuttyB Raptor Guide](#cortex-nuttyb-raptor-guide)
+- [Armada NuttyB Raptor Guide](#armada-nuttyb-raptor-guide)
+- [Legion NuttyB Raptor Guide](#legion-nuttyb-raptor-guide)
+- [General Tips & Tricks](#general-tips--tricks)
+- [Eco Guide/Understanding](#eco-guideunderstanding)
+- [Map Layout](#map-layout)
+
+## Cortex NuttyB Raptor Guide
 
 The aim of this guide is to give you a basic understanding of what level of economy you can get away with at the start of a NuttyB raptor game with a 10 minute grace period. There will always be more “optimal” ways to open for more raptor agro but this guide is for beginners who shouldn’t be worrying about agro and more about surviving.
 The image below is what the build will be based on using the 11x11 square shape as its design. The build can however be used on larger bases with a little adaptation.
@@ -100,7 +109,7 @@ Now you have a stable ECO and are looking to increase it. You also need to consi
 
 
 You’ve reached the end of this basic guide with this build you should be able to survive the first wave of raptors even at 7x wave multiplier if done correctly. I recommend practicing the build order in a solo game giving yourself a 10 min timer. 
-## ARMADA NUTTYB RAPTOR GUIDE
+## Armada NuttyB Raptor Guide
 
 The aim of this guide is to give you a basic understanding of what level of economy you can get away with at the start of a NuttyB raptor game with a 10 minute grace period. There will always be more “optimal” ways to open for more raptor agro but this guide is for beginners who shouldn’t be worrying about agro and more about surviving.
 The image below is what the build will be based on using the 16x12 square shape as its design. The build can however be used on larger bases with a little adaptation.
@@ -189,11 +198,11 @@ FROM HERE IT’S MORE OF A REACTIVE GAME SO THIS IS WHERE THE GUIDE ENDS. A FEW 
 
 ![image_345.png](Newcomers-Guide/images/image_345.webp)
 
-## LEGION NUTTYB RAPTOR GUIDE
+## Legion NuttyB Raptor Guide
 
-## GENERAL TIP&TRICKS
+## General Tips & Tricks
 
-## ECO GUIDE/UNDERSTANDING
+## Eco Guide/Understanding
 SHORT FROM ECO GUIDE
 T1 WIND MAKES 25 E/S
 DON’T MAKE SOLAR
@@ -206,7 +215,7 @@ GET E STORAGE BEFORE 10K E/S
 16 T2 WIND MAKES 4000 E - 6 T2 CONVERTERS TAKE 3600 E/S FOR 62 M/S
 2 AFUS MAKES 6000 E/S - EPIC CONVERTERS TAKE 6000 E/S FOR 120 M/S
 1 EPIC FUSION REACTOR MAKES 30000 E/S - 5 EPIC CONVERTERS TAKE 30000 E/S FOR 600 M/S
-## MAP LAYOUT
+## Map Layout
 MAP LAYOUT GUIDE
 This section of the guide will provide you understanding on these key points
 What an example of the positioning in the map means
