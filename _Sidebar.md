@@ -1,5 +1,7 @@
 ## 🦖 Collective NuttyB Raptors Wiki
 
+- [Changelog](https://github.com/BAR-NuttyB-collective/NuttyB-Raptors/blob/main/CHANGELOG.md)
+
 ### 📖 Guides
 - [🎓 Newcomers Guide](Newcomers-Guide/Newcomers-Guide)
 - [🧠 Advanced Guide](Advanced-Guide/Advanced-Guide)
@@ -14,9 +16,3 @@
 
 - [2025-10-23 Launcher Rebalances](2025-10-23_launcher_rebalances)
 - [2025-10-22 LRPC Rebalances](2025-10-22_lrpc_rebalances)
-
----
-
-**Authors:**
-- Cynder Quinn (CQs)
-- Fast
