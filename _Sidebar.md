@@ -11,8 +11,8 @@
 
 ### ⚖️ Rebalances
 
-- [2025-10-22 LRPC Rebalance](Rebalance/2025-10-22_lrpc_rebalance)
-- [2025-10-23 Launcher Rebalance](Rebalance/2025-10-23_launcher_rebalance)
+- [2025-10-22 LRPC Rebalance](Rebalance/2025-10-22-lrpc-rebalance)
+- [2025-10-23 Launcher Rebalance](Rebalance/2025-10-23-launcher-rebalance)
 
 ---
 
