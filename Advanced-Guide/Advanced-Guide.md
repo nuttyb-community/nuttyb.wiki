@@ -4,14 +4,6 @@ Authors: **Fast**
 
 ---
 
-## 📚 Useful Links
-- [Collective Configurator & Links](https://bar-nuttyb-collective.github.io/configurator/)
-- [NuttyB Discussion on BAR Discord](https://discord.com/channels/549281623154229250/1168959237641216131)
-- [100 Queens Replay](https://www.beyondallreason.info/replays?gameId=59d5c568d459673a59b605cfa810fcee)
-- [100 Queens YouTube Video](https://www.youtube.com/watch?v=WL4swUdSSCY)
-
----
-
 ## ⚠️ Disclaimer
 
 Most of this has been found out by either doing the math (clicking an object to see it’s stats and range) or by speccing people. Lu5ck, Frizt, Noryon, deathstalker14, purpleheart are examples for that.
