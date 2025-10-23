@@ -12,7 +12,7 @@ Authors: **Fast**
 
 ---
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 Most of this has been found out by either doing the math (clicking an object to see it’s stats and range) or by speccing people. Lu5ck, Frizt, Noryon, deathstalker14, purpleheart are examples for that.
 
