@@ -3,6 +3,7 @@
 - [Changelog](https://github.com/BAR-NuttyB-collective/NuttyB-Raptors/blob/main/CHANGELOG.md)
 
 ### 📖 Guides
+- [👥 Collective Guide](Collective-Guide/Collective-Guide)
 - [🎓 Newcomers Guide](Newcomers-Guide/Newcomers-Guide)
 - [🧠 Advanced Guide](Advanced-Guide/Advanced-Guide)
 - [🛠️ Lobby Creator Guide](Lobby)
