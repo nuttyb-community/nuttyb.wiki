@@ -6,7 +6,7 @@
 - [🎓 Newcomers Guide](Newcomers-Guide/Newcomers-Guide)
 - [🧠 Advanced Guide](Advanced-Guide/Advanced-Guide)
 - [🛠️ Lobby Creator Guide](Lobby)
-- [Old NuttyB 1.52 Doc](NuttyB-1.52)
+- [📜 NuttyB 1.52 Doc](NuttyB-1.52)
 
 ### 🔗 External Links
 - [Collective NuttyB Configurator](https://bar-nuttyb-collective.github.io/configurator/)
