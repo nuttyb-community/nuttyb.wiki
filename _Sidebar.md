@@ -5,6 +5,7 @@
 ### 📖 Guides
 - [🎓 Newcomers Guide](Newcomers-Guide/Newcomers-Guide)
 - [🧠 Advanced Guide](Advanced-Guide/Advanced-Guide)
+- [🛠️ Lobby Creator Guide](Lobby)
 
 ### 🔗 External Links
 - [Collective NuttyB Configurator](https://bar-nuttyb-collective.github.io/configurator/)
