@@ -6,6 +6,7 @@
 - [🎓 Newcomers Guide](Newcomers-Guide/Newcomers-Guide)
 - [🧠 Advanced Guide](Advanced-Guide/Advanced-Guide)
 - [🛠️ Lobby Creator Guide](Lobby)
+- [Old NuttyB 1.52 Doc](NuttyB-1.52)
 
 ### 🔗 External Links
 - [Collective NuttyB Configurator](https://bar-nuttyb-collective.github.io/configurator/)
@@ -16,4 +17,3 @@
 ### ⚖️ Rebalances
 
 - [2025-10-23 Launcher Rebalances](2025-10-23_launcher_rebalances)
-- [2025-10-22 LRPC Rebalances](2025-10-22_lrpc_rebalances)
