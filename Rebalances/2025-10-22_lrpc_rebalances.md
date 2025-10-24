@@ -46,7 +46,7 @@ This document summarizes the changes between V2 and V3 of the LRPC tweaks and sh
 +				areaofeffect = 250,
 +				edgeeffectiveness = 0.7,
 +				energypershot = 17000,
-+				range = 2700,
++				range = 2800,
 +				reloadtime = 16
  			}
  		}
@@ -106,7 +106,7 @@ This document summarizes the changes between V2 and V3 of the LRPC tweaks and sh
 | Unit                      | damage.default | burst | reload (V2 → V3) | range (V2 → V3) |     DPS (V2 → V3) | metalcost (V2 → V3) | Metal/DPS (V2 → V3) |
 | ------------------------- | -------------: | ----: | ---------------: | --------------: | ----------------: | ------------------: | ------------------: |
 | armbrtha (ARM Basilica)   |          33000 |     1 |          9 → 8.5 |     2400 → 2400 | 3666.67 → 3882.35 |       18500 → 18500 |     5.0455 → 4.7640 |
-| corint (Core Basilisk)    |          85000 |     1 |          18 → 16 |     2700 → 3200 | 4722.22 → 5312.50 |         4600 → 6900 |     0.9741 → 1.2990 |
+| corint (Core Basilisk)    |          85000 |     1 |          18 → 16 |     2700 → 2800 | 4722.22 → 5312.50 |         4600 → 6900 |     0.9741 → 1.2990 |
 | leglrpc (Legion Olympus)  |           4500 |     3 |            2 → 2 |     2000 → 2200 | 6750.00 → 6750.00 |         4700 → 6300 |     0.6963 → 0.9333 |
 
 - armbrtha (ARM Basilica): better metal efficiency (lower Metal/DPS) with the same metalcost due to faster reload.
