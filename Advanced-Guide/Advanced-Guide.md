@@ -30,9 +30,9 @@ Special thanks to "txpera" for showing me T1 converters :)
 
 ---
 
-## 🛠️ Widgets
+### 🛠️ Essential Widgets
 
-For a comprehensive list of essential and helpful widgets, see the dedicated **[🛠️ Widgets](../Widgets)** page.
+For a list of essential and helpful widgets, see the dedicated **[Widgets](Widgets)** page.
 
 ---
 

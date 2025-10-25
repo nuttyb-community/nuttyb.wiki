@@ -51,7 +51,7 @@ NuttyB Raptors is a challenging defense survival mod for BAR that transforms the
 
 ### 🛠️ Essential Widgets
 
-For a comprehensive list of essential and helpful widgets, see the dedicated **[🛠️ Widgets](../Widgets)** page.
+For a list of essential and helpful widgets, see the dedicated **[Widgets](Widgets)** page.
 
 ### 🎛️ Interface Settings
 - **Disable Auto Erase Map Marks** → keeps your layout lines

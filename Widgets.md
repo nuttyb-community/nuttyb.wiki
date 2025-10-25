@@ -1,23 +1,25 @@
 # 🛠️ Widgets
 
-Widgets are script files that enhance BAR. Some of them are especially useful in Nutty Raptor.
+Widgets are script files that enhance BAR. Most of them are only useful in Nutty Raptor.
+
+These need "Allow Custom Widgets" enabled in lobby settings which is the default for NuttyB.
 
 ## ⚙️ Essential Widgets
 
 **Must-Have Widgets:**
-- [**"New" Raptor Panel**](https://github.com/goldjee/BAR-Widgets/tree/main/raptor-panel) - Detailed damage and aggro info
-- [**Map Start Lines Widget**](https://gist.github.com/rcorex/15ac19cad881b85d2d1e8c1f482b9525) - Layout planning lines
-- [**Reclaim Selected**](https://github.com/manshanko/bar-widgets/blob/main/cmd_reclaim_selected.lua) - One-button reclaim (essential)
-- [**Holo Place**](https://github.com/timuela/BAR-widgets/blob/main/holo_place_no_hijacking.lua) - Auto-place next building
+- [**"New" Raptor Panel**](https://github.com/goldjee/BAR-Widgets/tree/main/raptor-panel) - Detailed damage and aggro info [discord](https://discord.com/channels/549281623154229250/1429215779311587380)
+- [**Map Start Lines Widget**](https://github.com/timuela/BAR-auto_draw_grid) - Layout planning lines [discord](https://discord.com/channels/549281623154229250/1377685542187303002)
+- [**Reclaim Selected**](https://github.com/manshanko/bar-widgets) - One-button reclaim (essential) [discord](https://discord.com/channels/549281623154229250/1134843012405534831)
+- [**Holo Place**](https://github.com/timuela/BAR-widgets) - Auto-place next building [discord](https://discord.com/channels/549281623154229250/1380625454960083155)
 - [**Build Orders**](https://github.com/noryon/BARWidgets/tree/main/BuildOrders) - Replace buildings efficiently
 - [**Always Show Building Grid**](https://discord.com/channels/549281623154229250/1168959237641216131/1221702143761842267) - Grid always visible
 
 **Helpful Widgets:**
-- [**"Old" Raptor Stats Panel**](https://gist.github.com/tetrisface/2f99f5a5b179e3ac42e7e63825880713) - Shows your aggro levels
-- [**Layout Planner**](https://github.com/noryon/BARWidgets/tree/main/LayoutPlanner) - Perfect placement assistance
+- [**"Old" Raptor Stats Panel**](https://gist.github.com/tetrisface/2f99f5a5b179e3ac42e7e63825880713) - Shows your aggro levels [discord](https://discord.com/channels/549281623154229250/1203485910512173096)
+- [**Layout Planner**](https://github.com/noryon/BARWidgets/tree/main/LayoutPlanner) - Perfect placement assistance [discord](https://discord.com/channels/549281623154229250/1383202304345378826)
 - [**Anti Reminder**](https://discord.com/channels/549281623154229250/1206703169585811456) - Anti-nuke warnings at 66% evo
 - [**Queen Ping**](https://github.com/timuela/BAR-widgets/blob/main/queen_ping.lua) - Track queen deaths
-- [**Shield Ground Rings**](https://discord.com/channels/549281623154229250/1267570039197007943/1267570039197007943) - Shield rings on ground with different colors ⚠️ Only works on flat maps such as Full Metal Plate
+- [**Shield Ground Rings**](https://discord.com/channels/549281623154229250/1267570039197007943/1267570039197007943) - Shield rings on ground with different colors: Only works on flat maps such as Full Metal Plate
 
 ## 🚫 Widgets to Disable
 
@@ -36,8 +38,17 @@ Widgets are script files that enhance BAR. Some of them are especially useful in
 
 ## 🔧 Installation Help
 
-For detailed installation instructions, check the [**Layout Planner**](https://github.com/noryon/BARWidgets/tree/main/LayoutPlanner) repository which has a nice how-to guide on installing widgets.
+It is very simple, you just need a folder named Widgets inside your game folder, as such:
 
+[...]\Beyond-All-Reason\data\LuaUI\Widgets
+
+(one fast way to reach the root folder is to just click with the right mouse button on your game desktop icon and go "Open folder", then you create the LuaUI and Widget folder if needed.)
+
+To install a widget you just copy the .lua file inside the Widgets folder. In game you can enable/disable installed widgets by name on the widget menu (press [F11] inside a game).
+
+If [F11] doesn't work, you can try `/widgetselector` in public chat.
+
+If you installed a widget while your game is open, it may not be recognized by the system, you need to close and open the game again or use the command `/luaui reload`.
 ---
 
-*Essential widgets are crucial for competitive raptor gameplay. Make sure to install and configure them before joining matches.*
+*Essential widgets are crucial for competitive raptor gameplay.*
