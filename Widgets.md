@@ -49,6 +49,7 @@ To install a widget you just copy the .lua file inside the Widgets folder. In ga
 If [F11] doesn't work, you can try `/widgetselector` in public chat.
 
 If you installed a widget while your game is open, it may not be recognized by the system, you need to close and open the game again or use the command `/luaui reload`.
+
 ---
 
 *Essential widgets are crucial for competitive raptor gameplay.*
