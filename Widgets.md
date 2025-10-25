@@ -4,7 +4,7 @@ Widgets are script files that enhance BAR. Most of them are only useful in Nutty
 
 These need "Allow Custom Widgets" enabled in lobby settings which is the default for NuttyB.
 
-## ⚙️ Essential Widgets
+### ⚙️ Essential Widgets
 
 **Must-Have Widgets:**
 - [**"New" Raptor Panel**](https://github.com/goldjee/BAR-Widgets/tree/main/raptor-panel) - Detailed damage and aggro info [discord](https://discord.com/channels/549281623154229250/1429215779311587380)
@@ -21,13 +21,13 @@ These need "Allow Custom Widgets" enabled in lobby settings which is the default
 - [**Queen Ping**](https://github.com/timuela/BAR-widgets/blob/main/queen_ping.lua) - Track queen deaths
 - [**Shield Ground Rings**](https://discord.com/channels/549281623154229250/1267570039197007943/1267570039197007943) - Shield rings on ground with different colors: Only works on flat maps such as Full Metal Plate
 
-## 🚫 Widgets to Disable
+### 🚫 Widgets to Disable
 
 **Performance Considerations:**
 - **Disable Reclaim Field Highlight Widget** - Too expensive for raptor games
 - **Disable LoS view** - Performance impact
 
-## 📋 Widget Reference Table
+### 📋 Widget Reference Table
 
 | **Widget** | **Description** |
 | --- | --- |
@@ -36,7 +36,7 @@ These need "Allow Custom Widgets" enabled in lobby settings which is the default
 | [**Anti reminder**](https://discord.com/channels/549281623154229250/1206703169585811456) | Shows a blinking red warning text at 66% raptor tech evolution if you don't have any anti nuke. |
 | [**Shield ground rings**](https://discord.com/channels/549281623154229250/1267570039197007943/1267570039197007943) | This widget adds shield rings on the ground with different colors and animates the queued shields' rings for added visibility. ⚠️Only works on flat map such as Full Metal Plate |
 
-## 🔧 Installation Help
+### 🔧 Installation Help
 
 It is very simple, you just need a folder named Widgets inside your game folder, as such:
 
