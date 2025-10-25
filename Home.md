@@ -9,7 +9,7 @@ Welcome to the Collective NuttyB wiki!
 #### 🎓 **Old Newcomers Guide**
 *Detailed faction-specific build orders and strategies*
 
-⚠️ **WARNING**: This is an AI-converted version of the original guide - accuracy not guaranteed
+**WARNING**: This is an AI-converted version of the original guide - accuracy not guaranteed
 
 #### 🧠 **Advanced Guide**
 
@@ -19,7 +19,7 @@ Welcome to the Collective NuttyB wiki!
 #### 👥 **Collective Guide**
 *Comprehensive combined strategies*
 
-⚠️ **WARNING**: AI generated collection of guides, incomplete, buggy and a work in progress
+**WARNING**: AI generated collection of guides, incomplete, buggy and a work in progress
 
 #### 🛠️ **Widgets**
 *Essential and helpful widgets for NuttyB Raptors*
@@ -27,7 +27,7 @@ Welcome to the Collective NuttyB wiki!
 #### 🛠️ **Lobby Creator Guide**
 *Practical lobby setup and management*
 
-⚠️ **Warning**: AI-generated content, work in progress
+**Warning**: AI-generated content, work in progress
 
 #### 📜 **NuttyB 1.52 Documentation**
 *Old Official mod documentation and changelog*
