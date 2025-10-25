@@ -1,7 +1,7 @@
 ## 🦖 Collective NuttyB Raptors Wiki
 
-- [Changelog](https://github.com/BAR-NuttyB-collective/NuttyB-Raptors/blob/main/CHANGELOG.md)
-
+### 📚 Resources
+- [📋 Changelog](https://github.com/BAR-NuttyB-collective/NuttyB-Raptors/blob/main/CHANGELOG.md)
 - [🛠️ Widgets](Widgets)
 
 ### 📖 Guides
