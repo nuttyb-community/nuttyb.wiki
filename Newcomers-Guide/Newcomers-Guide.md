@@ -1,6 +1,6 @@
-# NuttyB Raptor Guide by Cynder Quinn (CQs)
+# Old NuttyB Raptor Guide by Cynder Quinn (CQs)
 
-> This is an AI converted version of the [original](https://docs.google.com/document/d/11FfEiKAjp0NSKTwvmywqUNefrOqVapnW5e3o5azSmXY/) guide by Cynder Quinn (CQs). 
+⚠️ **WARNING**: This is an AI-converted version of the [original](https://docs.google.com/document/d/11FfEiKAjp0NSKTwvmywqUNefrOqVapnW5e3o5azSmXY/) guide by Cynder Quinn (CQs) - accuracy not guaranteed.
 
 ## Table of Contents
 

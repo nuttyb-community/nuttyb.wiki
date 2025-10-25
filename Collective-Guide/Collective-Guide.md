@@ -1,6 +1,6 @@
 # 🦖 NuttyB Raptors Collective Guide
 
-> WARNING: AI generated collection of guides, incomplete and buggy.
+⚠️ **WARNING**: AI generated collection of guides, incomplete, buggy and a work in progress
 
 *A comprehensive guide combining beginner, intermediate, and advanced strategies*
 
@@ -51,19 +51,7 @@ NuttyB Raptors is a challenging defense survival mod for BAR that transforms the
 
 ### 🛠️ Essential Widgets
 
-**Must-Have Widgets:**
-- [**"New" Raptor Panel**](https://github.com/goldjee/BAR-Widgets/tree/main/raptor-panel) - Detailed damage and aggro info
-- [**Map Start Lines Widget**](https://gist.github.com/rcorex/15ac19cad881b85d2d1e8c1f482b9525) - Layout planning lines
-- [**Reclaim Selected**](https://github.com/manshanko/bar-widgets/blob/main/cmd_reclaim_selected.lua) - One-button reclaim (essential)
-- [**Holo Place**](https://github.com/timuela/BAR-widgets/blob/main/holo_place_no_hijacking.lua) - Auto-place next building
-- [**Build Orders**](https://github.com/noryon/BARWidgets/tree/main/BuildOrders) - Replace buildings efficiently
-- [**Always Show Building Grid**](https://discord.com/channels/549281623154229250/1168959237641216131/1221702143761842267) - Grid always visible
-
-**Helpful Widgets:**
-- [**"Old" Raptor Stats Panel**](https://gist.github.com/tetrisface/2f99f5a5b179e3ac42e7e63825880713) - Shows your aggro levels
-- [**Layout Planner**](https://github.com/noryon/BARWidgets/tree/main/LayoutPlanner) - Perfect placement assistance
-- [**Anti Reminder**](https://discord.com/channels/549281623154229250/1206703169585811456) - Anti-nuke warnings at 66% evo
-- [**Queen Ping**](https://github.com/timuela/BAR-widgets/blob/main/queen_ping.lua) - Track queen deaths
+For a comprehensive list of essential and helpful widgets, see the dedicated **[🛠️ Widgets](../Widgets)** page.
 
 ### 🎛️ Interface Settings
 - **Disable Auto Erase Map Marks** → keeps your layout lines
@@ -418,7 +406,7 @@ NuttyB Raptors is a challenging defense survival mod for BAR that transforms the
 - **Queen preparation**: Plan 5 minutes ahead
 
 ### 🎯 Priority Checklist
-1. ✅ Essential widgets installed
+1. ✅ Essential widgets installed (see [Widgets](../Widgets) page)
 2. ✅ Build order practiced
 3. ✅ Position role understood
 4. ✅ Defense ratios memorized

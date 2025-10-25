@@ -2,10 +2,12 @@
 
 - [Changelog](https://github.com/BAR-NuttyB-collective/NuttyB-Raptors/blob/main/CHANGELOG.md)
 
+- [🛠️ Widgets](Widgets)
+
 ### 📖 Guides
-- [👥 Collective Guide](Collective-Guide/Collective-Guide)
-- [🎓 Newcomers Guide](Newcomers-Guide/Newcomers-Guide)
+- [🎓 Old Newcomers Guide](Newcomers-Guide/Newcomers-Guide)
 - [🧠 Advanced Guide](Advanced-Guide/Advanced-Guide)
+- [👥 Collective Guide](Collective-Guide/Collective-Guide)
 - [🛠️ Lobby Creator Guide](Lobby)
 - [📜 NuttyB 1.52 Doc](NuttyB-1.52)
 

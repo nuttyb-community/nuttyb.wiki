@@ -74,14 +74,7 @@ Wind turbines, solar collectors, energy converters…
 
 # **Useful widgets**
 
-Widgets are script files that enhance BAR. Some of them are especially useful in Nutty Raptor.
-
-| **Widget** | **Description** |
-| --- | --- |
-| [**Raptor panel with aggro**](https://discord.com/channels/549281623154229250/1203485910512173096)** (external link) | A mod for raptor stat panel that can show how many raptors your base is attracting compared to other players. |
-| [**Always show building grid**](https://discord.com/channels/549281623154229250/1168959237641216131/1221702143761842267)** (external link) | Building grid always shows at your current cursor location, instead of only showing when placing building ghosts. |
-| [**Anti reminder**](https://discord.com/channels/549281623154229250/1206703169585811456)** (external link) | Shows a blinking red warning text at 66% raptor tech evolution if you don't have any anti nuke. |
-| [**Shield ground rings**](https://discord.com/channels/549281623154229250/1267570039197007943/1267570039197007943)** (external link) | This widget adds shield rings on the ground with different colors and animates the queued shields' rings for added visibility. ⚠️Only works on flat map such as Full Metal Plate |
+For a comprehensive list of essential and helpful widgets, see the dedicated **[🛠️ Widgets](../Widgets)** page.
 
 ![](NuttyB-1.52/divider.webp)
 
@@ -284,9 +277,9 @@ A bit of context: Raptors usually try to target areas of strong economy
 (yes they have full knowledge of where things are). If a raptor is commanded to move into an area which is unreachable, for example because it is walled off, then the pathfinder will have to search the entire pathing space to be sure that there is indeed no way to path there, and find the closest possible point that it can reach. This is quite expensive to do, and can result in large lag spikes.
 
 💹🚫
-**Disable Reclaim Field Highlight Widget**
+**Performance Settings**
 
-Currently it is absolutely too expensive to be run in raptor games
+See the **[🛠️ Widgets](../Widgets)** page for widget performance recommendations.
 
 💡🚫 **Disable LoS view**
 

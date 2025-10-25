@@ -1,9 +1,5 @@
 # 🦖 NuttyB Raptors Guide
 
-Authors: **Fast**
-
----
-
 ## ⚠️ Disclaimer
 
 Most of this has been found out by either doing the math (clicking an object to see it’s stats and range) or by speccing people. Lu5ck, Frizt, Noryon, deathstalker14, purpleheart are examples for that.
@@ -36,19 +32,7 @@ Special thanks to "txpera" for showing me T1 converters :)
 
 ## 🛠️ Widgets
 
-These are links.....
-
-- [**"New" Raptor Panel**](https://github.com/goldjee/BAR-Widgets/tree/main/raptor-panel) - Detailed infos about you and you'r damage.
-- [**"Old" Raptor Stats Panel**](https://gist.github.com/tetrisface/2f99f5a5b179e3ac42e7e63825880713) - Show's you you'r aggro.
-- [Map Start Lines Widget](https://gist.github.com/rcorex/15ac19cad881b85d2d1e8c1f482b9525) - The "Lines"
-- [**Reclaim Selected**](https://github.com/manshanko/bar-widgets/blob/main/cmd_reclaim_selected.lua) – one-button reclaim (essential).
-- [**Holo Place**](https://github.com/timuela/BAR-widgets/blob/main/holo_place_no_hijacking.lua) – Places automaticaly the next building, configureable to 30%, 60%, 90% or instant.
-- [**Layout Planner**](https://github.com/noryon/BARWidgets/tree/main/LayoutPlanner) – helps with perfect placement. Also has a nice howto on howto install Widgets!
-- [**Build Orders**](https://github.com/noryon/BARWidgets/tree/main/BuildOrders) – Replace any Building with another, VERY OP.
-
-## 🛠️ Misc Widgets
-
-- [**Queen Ping**](https://github.com/timuela/BAR-widgets/blob/main/queen_ping.lua) - Ping's every dead Queen - count them!
+For a comprehensive list of essential and helpful widgets, see the dedicated **[🛠️ Widgets](../Widgets)** page.
 
 ---
 
@@ -99,7 +83,7 @@ These are links.....
 ---
 
 ## 📈 Build Orders & Starts
-### Fast’s Corner Start
+### Fast’s Start
 1. ~30× T1 Wind
 2. 10× T1 Turrets → upgrade path to T2 Wind
 3. 8× T1 Turrets for T1 Converters
