@@ -29,7 +29,7 @@ Welcome to the Collective NuttyB wiki!
 ### ⚖️ Recent Rebalances
 
 #### ⚖️ **Launcher Rebalances (2025-10-23)**
-*Latest weapon balance changes*
+*Latest Launcher balance changes*
 
 ---
 

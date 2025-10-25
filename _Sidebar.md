@@ -5,9 +5,9 @@
 - [🛠️ Widgets](Widgets)
 
 ### 📖 Guides
-- [🎓 Old Newcomers Guide](Newcomers-Guide/Newcomers-Guide)
-- [🧠 Advanced Guide](Advanced-Guide/Advanced-Guide)
-- [👥 Collective Guide](Collective-Guide/Collective-Guide)
+- [🎓 Old Newcomers Guide](Newcomers-Guide)
+- [🧠 Advanced Guide](Advanced-Guide)
+- [👥 Collective Guide](Collective-Guide)
 - [🛠️ Lobby Creator Guide](Lobby)
 - [📜 NuttyB 1.52 Doc](NuttyB-1.52)
 
