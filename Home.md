@@ -1,27 +1,28 @@
 Welcome to the Collective NuttyB wiki!
 
-### 📖 Guides
+### Guides
 
-#### 🧠 **Advanced Guide**
+#### Advanced Guide
 
-*Optimization strategies and advanced tactics*
+Optimization strategies and advanced tactics
 
-#### 🎓 **Old Newcomers Guide**
-*Detailed faction-specific build orders and strategies*
+#### Old Newcomers Guide
 
-#### 🛠️ **Widgets**
-*Essential and helpful widgets for NuttyB Raptors*
+Detailed faction-specific build orders and strategies
 
-#### 🛠️ **Lobby Creator Guide**
-*Practical lobby setup and management*
+#### Lobby Creator Guide
 
-#### 📜 **NuttyB 1.52 Documentation**
-*Old Official mod documentation and changelog*
+Practical lobby setup and management
 
-### ⚖️ Recent Rebalances
+#### NuttyB 1.52 Documentation
 
-#### ⚖️ **Launcher Rebalances (2025-10-23)**
-*Latest Launcher balance changes*
+Old Official mod documentation and changelog
+
+### Rebalances
+
+#### Launcher Rebalances (2025-10-23)
+
+Latest Launcher balance changes
 
 ---
 
