@@ -1,13 +1,16 @@
-## 🦖 Collective NuttyB Raptors Wiki
+## 🦖 Collective NuttyB Wiki
+
+### 🏠 Home
+
+- [🏠 Home](/)
 
 ### 📚 Resources
-- [📋 Changelog](https://github.com/BAR-NuttyB-collective/NuttyB-Raptors/blob/main/CHANGELOG.md)
+- [📋 Changelog](https://github.com/BAR-NuttyB-collective/NuttyB/blob/main/CHANGELOG.md)
 - [🛠️ Widgets](Widgets)
 
 ### 📖 Guides
-- [🎓 Old Newcomers Guide](Newcomers-Guide)
 - [🧠 Advanced Guide](Advanced-Guide)
-- [👥 Collective Guide](Collective-Guide)
+- [🎓 Old Newcomers Guide](Newcomers-Guide)
 - [🛠️ Lobby Creator Guide](Lobby)
 - [📜 NuttyB 1.52 Doc](NuttyB-1.52)
 

@@ -1,21 +1,15 @@
-## 🦖 Collective NuttyB Raptors Wiki
+## 🦖 Collective NuttyB Wiki
 
 Welcome to the Collective NuttyB wiki!
 
-> ⚠️ **Important Notice**: Several wiki entries contain AI-generated content and may have accuracy issues. Please contribute corrections and improvements where needed.
-
 ### 📖 Guides
-
-#### 🎓 **Old Newcomers Guide**
-*Detailed faction-specific build orders and strategies*
 
 #### 🧠 **Advanced Guide**
 
 *Optimization strategies and advanced tactics*
 
-
-#### 👥 **Collective Guide**
-*Comprehensive combined strategies*
+#### 🎓 **Old Newcomers Guide**
+*Detailed faction-specific build orders and strategies*
 
 #### 🛠️ **Widgets**
 *Essential and helpful widgets for NuttyB Raptors*

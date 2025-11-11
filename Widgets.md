@@ -46,7 +46,7 @@ It is very simple, you just need a folder named Widgets inside your game folder,
 
 To install a widget you just copy the .lua file inside the Widgets folder. In game you can enable/disable installed widgets by name on the widget menu (press [F11] inside a game).
 
-If [F11] doesn't work, you can try `/widgetselector` in public chat.
+~~If [F11] doesn't work, you can try `/widgetselector` in public chat.~~ easyiest is to go to "Settings" -> "Custom" to enable/disalbe custom widgets.
 
 If you installed a widget while your game is open, it may not be recognized by the system, you need to close and open the game again or use the command `/luaui reload`.
 
