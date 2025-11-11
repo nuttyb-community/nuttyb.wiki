@@ -1,5 +1,3 @@
-## 🦖 Collective NuttyB Wiki
-
 Welcome to the Collective NuttyB wiki!
 
 ### 📖 Guides
