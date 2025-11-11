@@ -30,6 +30,9 @@ These need "Allow Custom Widgets" enabled in lobby settings which is the default
 ### 🔧 Installation Help
 
 1. Open the `BAR Launcher` and click "Open Install Directory".
+
+<img width="676" height="386" alt="swappy-20251112_003259" src="https://github.com/user-attachments/assets/621f7b2c-8a07-49bf-b965-2b7ed2d24e18" />
+
 2. Create the folders `LuaUI\Widgets\` in that Directory.
 3. Start the game if not already started.
 4. Use `Settings` -> `Custom` to enable/disable widgets.
