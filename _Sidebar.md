@@ -1,8 +1,6 @@
-## 🦖 Collective NuttyB Wiki
-
 ### 🏠 Home
 
-- [🏠 Home](/)
+- [🏠 Home](https://github.com/BAR-NuttyB-collective/NuttyB/wiki)
 
 ### 📚 Resources
 - [📋 Changelog](https://github.com/BAR-NuttyB-collective/NuttyB/blob/main/CHANGELOG.md)
