@@ -4,8 +4,6 @@ Widgets are script files that enhance BAR. Most of them are only useful in Nutty
 
 These need "Allow Custom Widgets" enabled in lobby settings which is the default for NuttyB.
 
-### ⚙️ Essential Widgets
-
 **Must-Have Widgets:**
 - [**"New" Raptor Panel**](https://github.com/goldjee/BAR-Widgets/tree/main/raptor-panel) - Detailed damage and aggro info [discord](https://discord.com/channels/549281623154229250/1429215779311587380)
 - [**Map Start Lines Widget**](https://github.com/timuela/BAR-auto_draw_grid) - Layout planning lines [discord](https://discord.com/channels/549281623154229250/1377685542187303002)
