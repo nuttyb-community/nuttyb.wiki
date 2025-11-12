@@ -7,7 +7,7 @@
 - [🛠️ Widgets](Widgets)
 
 ### 📖 Guides
-- [🧠 Advanced Guide](Advanced-Guide)
+- [🧠 Advanced Raptors Guide](Advanced-Raptors-Guide)
 - [🎓 Old Newcomers Guide](Newcomers-Guide)
 - [🛠️ Lobby Creator Guide](Lobby)
 - [📜 NuttyB 1.52 Doc](NuttyB-1.52)
