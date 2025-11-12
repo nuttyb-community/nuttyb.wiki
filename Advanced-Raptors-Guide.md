@@ -1,17 +1,15 @@
-# 🦖 NuttyB Raptors Guide
-
-## ⚠️ Disclaimer
-
-Most of this has been found out by either doing the math (clicking an object to see it’s stats and range) or by speccing people. Lu5ck, Frizt, Noryon, deathstalker14, purpleheart are examples for that.
-
-Special thanks to "txpera" for showing me T1 converters :)
+> Disclaimer: Most of this has been found out by either doing the math (clicking an object to see it’s stats and range) or by speccing people. Lu5ck,  Frizt, Noryon, deathstalker14, purpleheart are examples for that. Special thanks to "txpera" for showing me T1 converters :)
 
 ---
 
-## ⚙️ Settings & Setup
+#### ⚙️ Settings & Setup
+
 - **Interface**
   - Disable *Auto Erase Map Marks* → keeps your layout lines.
   - Disable *Factory Guard* → constructors follow factory orders instead of guarding.
+
+- **Essential Widgets**  
+  For a list of essential and helpful widgets, see the dedicated **[Widgets](Widgets)** page.
 
 - **Performance**
   - Raptors mod needs a strong PC. On weak PCs, set GFX to *Lowest* (better FPS and visibility).
@@ -19,7 +17,7 @@ Special thanks to "txpera" for showing me T1 converters :)
 
 ---
 
-## 👀 For New Players
+#### 👀 For New Players
 - **Spec a few games** before jumping in to learn how Raptors flow.
 - **Corners vs. Sides:**
   - **Corner** = fewer defense lines, more eco space, but attracts raptors to side if eco is too high.
@@ -30,13 +28,7 @@ Special thanks to "txpera" for showing me T1 converters :)
 
 ---
 
-### 🛠️ Essential Widgets
-
-For a list of essential and helpful widgets, see the dedicated **[Widgets](Widgets)** page.
-
----
-
-## ⚡ Economy & Efficiency
+#### ⚡ Economy & Efficiency
 - **T1 Converters**
   - Cheap (1M, T2 cost 380M), but inefficient and space-heavy.
   - Only use up to ~20–30k Energy.
@@ -58,7 +50,7 @@ For a list of essential and helpful widgets, see the dedicated **[Widgets](Widge
 
 ---
 
-## 🏰 Defenses
+#### 🏰 Defenses
 - **Walls**
   - T1 = paper.
   - T2 = weak.
@@ -82,8 +74,8 @@ For a list of essential and helpful widgets, see the dedicated **[Widgets](Widge
 
 ---
 
-## 📈 Build Orders & Starts
-### Fast’s Start
+#### 📈 Build Orders & Starts
+##### Fast’s Start
 1. ~30× T1 Wind
 2. 10× T1 Turrets → upgrade path to T2 Wind
 3. 8× T1 Turrets for T1 Converters
@@ -101,7 +93,7 @@ For a list of essential and helpful widgets, see the dedicated **[Widgets](Widge
 
 ---
 
-## 🧠 Advanced Tactics
+#### 🧠 Advanced Tactics
 - **Reclaim Farming**
   - Use ARM Beamer / Core Twin Guard + drones on repeat reclaim.
   - Hives = strong AA, farm carefully.
@@ -125,7 +117,7 @@ For a list of essential and helpful widgets, see the dedicated **[Widgets](Widge
 
 ---
 
-## 🚫 Common Mistakes
+#### 🚫 Common Mistakes
 - Building too far forward → steals aggro from teammate.
 - Not building on frontline → neighbor dies.
 - Converters too close → chain-explosions with Fusions.
@@ -133,7 +125,7 @@ For a list of essential and helpful widgets, see the dedicated **[Widgets](Widge
 
 ---
 
-## 👑 Queens & Endgame
+#### 👑 Queens & Endgame
 - Before Queens arrive:
   - 2× layers of closed EPIC walls - put them "off" just after build as you eager queens else. Also closed EPIC's have 4x resist/health.
   - Have backline AA and shields for all your eco.
