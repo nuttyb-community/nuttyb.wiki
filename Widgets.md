@@ -19,13 +19,6 @@ These need "Allow Custom Widgets" enabled in lobby settings which is the default
 - [**Queen Ping**](https://github.com/timuela/BAR-widgets/blob/main/queen_ping.lua) - Track queen deaths
 - [**Shield Ground Rings**](https://discord.com/channels/549281623154229250/1267570039197007943/1267570039197007943) - This widget adds shield rings on the ground with different colors and animates the queued shields' rings for added visibility. ⚠️Only works on flat map such as Full Metal Plate
 
-#### Widgets to Disable
-
-This needs `/widgetselector` / `F11`, it's easy to break the game in there, take care!
-
-- **Disable Reclaim Field Highlight Widget** - Too expensive for raptor games
-- **Disable LoS view** - Performance impact
-
 ### Install Guide
 
 1. Open the `BAR Launcher` and click "Open Install Directory".
@@ -36,6 +29,13 @@ This needs `/widgetselector` / `F11`, it's easy to break the game in there, take
 3. Start the game if not already started.
 4. Use `Settings` -> `Custom` to enable/disable widgets.
 -  Use `/luaui reload` in public chat to reload widgets.
+
+#### Widgets to Disable
+
+This needs `/widgetselector` / `F11`, it's easy to break the game in there, take care!
+
+- **Disable Reclaim Field Highlight Widget** - Too expensive for raptor games
+- **Disable LoS view** - Performance impact
 
 ---
 
